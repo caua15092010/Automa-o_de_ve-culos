@@ -14,6 +14,7 @@ Samuel
 Mizael Souto
 📌 Sobre o Projeto
 
+
 Este projeto aborda a automação de veículos, explorando a integração entre mecânica, eletrônica, programação e sistemas de controle para o desenvolvimento de veículos capazes de realizar determinadas tarefas de forma automática.
 
 A automação de veículos permite aumentar a eficiência, precisão e segurança em diferentes ambientes. O projeto apresenta os principais componentes utilizados nesse tipo de sistema, como motores, sensores, controladores e dispositivos de comunicação.
