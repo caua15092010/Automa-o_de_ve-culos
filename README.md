@@ -2,7 +2,7 @@
 🚗 AutoDrive – Automação Veicular Inteligente
 
 Automação de veículos
-Artur, Bernardo, Cauã, Ezequiel, Juan L. e Samuel — 104 - Mecatrônica 2
+*Artur*, *Bernardo*, *Cauã*, *Ezequiel*, *Juan L*. e *Samuel* — 104 - Mecatrônica 2
 
 📌 Sobre o Projeto
 
