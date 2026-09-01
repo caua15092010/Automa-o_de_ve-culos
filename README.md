@@ -1,141 +1,97 @@
-
-🚗 AutoDrive – Automação Veicular Inteligente
-
-Automação de veículos
-*Artur*, *Bernardo*, *Cauã*, *Ezequiel*, *Juan L*. e *Samuel* — 104 - Mecatrônica 2
-
+🤖 Projeto de Mecatrônica 2 — Automação de Veículos
+📋 Informações Gerais
+Informação	Detalhes
+Curso	Mecatrônica 2
+Tema	Automação de veículos
+Local / Laboratório	Sala 104
+👥 Integrantes da Equipe
+Artur
+Bernardo
+Cauã
+Ezequiel
+Juan L.
+Samuel
+Mizael Souto
 📌 Sobre o Projeto
 
-A AutoDrive é uma plataforma de automação veicular que integra inteligência artificial, sensores de última geração e conectividade em tempo real para transformar a maneira como interagimos com os veículos.
+Este projeto aborda a automação de veículos, explorando a integração entre mecânica, eletrônica, programação e sistemas de controle para o desenvolvimento de veículos capazes de realizar determinadas tarefas de forma automática.
 
-Nosso propósito é tornar a mobilidade mais segura, eficiente e acessível, oferecendo soluções que vão desde a assistência à condução até níveis avançados de autonomia, nos quais o veículo é capaz de tomar decisões com base em dados do ambiente.
+A automação de veículos permite aumentar a eficiência, precisão e segurança em diferentes ambientes. O projeto apresenta os principais componentes utilizados nesse tipo de sistema, como motores, sensores, controladores e dispositivos de comunicação.
 
-🔍 O que é Automação de Veículos?
+O objetivo é demonstrar o funcionamento de um sistema automatizado, desde a captação de informações pelos sensores até o processamento dos dados e execução dos movimentos do veículo.
 
-A automação veicular consiste na aplicação de tecnologias eletrônicas, computacionais e de sensoriamento para reduzir ou eliminar a intervenção humana no controle de um veículo.
+🎯 Aplicações Práticas
+🚗 Veículos Autônomos: desenvolvimento de veículos capazes de se movimentar sem a necessidade de controle manual constante.
+📦 Transporte de Materiais: utilização de veículos automatizados para transportar produtos e componentes dentro de ambientes industriais.
+🧭 Sistemas de Navegação: uso de sensores e sistemas de controle para definir trajetórias e orientar o veículo.
+🚧 Detecção de Obstáculos: aplicação de sensores para identificar objetos e evitar colisões durante a movimentação.
+🏭 Logística Industrial: utilização de veículos automatizados para otimizar o transporte e a distribuição de materiais.
+🎮 Controle Remoto: desenvolvimento de sistemas que permitem controlar o veículo por meio de dispositivos eletrônicos ou computadores.
+⚙️ Pilares e Arquitetura do Sistema
+Camada	Tecnologias & Componentes	Função Principal
+🔩 Mecânica	Chassi, rodas, engrenagens e eixos	Estrutura e movimentação física do veículo
+⚡ Eletrônica e Potência	Motores DC, servomotores, drivers e baterias	Fornecimento de energia e controle dos movimentos
+📡 Sensoriamento	Sensores ultrassônicos, infravermelhos e encoders	Identificação de obstáculos e coleta de informações do ambiente
+🧠 Controle & Processamento	Arduino, ESP32, microcontroladores e lógica de controle	Processamento dos dados e tomada de decisões
+📶 Redes e Comunicação	Bluetooth, Wi-Fi e comunicação serial	Transmissão de informações e controle do veículo
+🛠️ Tecnologias e Ferramentas
+💻 Linguagens e Programação
+C/C++
+Python
+Programação de microcontroladores
+🔌 Controladores
+Arduino
+ESP32
+Outros microcontroladores
+⚙️ Motores e Atuadores
+Motores DC
+Servomotores
+Drivers de potência
+📡 Sensoriamento
+Sensores ultrassônicos
+Sensores infravermelhos
+Encoders
+Câmeras
+🖥️ Modelagem e Simulação
+Modelagem 3D
+CAD
+Ferramentas de simulação
+📶 Comunicação
+Bluetooth
+Wi-Fi
+Comunicação serial
+🛡️ Segurança
+Botão de emergência
+Controle de velocidade
+Sistemas de detecção de obstáculos
+🎯 Objetivos do Projeto
+Objetivo Geral
 
-Essas tecnologias incluem desde sistemas de:
+Desenvolver e apresentar os conceitos envolvidos na automação de veículos, demonstrando a integração entre diferentes áreas da Mecatrônica para criar um sistema capaz de executar movimentos de forma automatizada.
 
-🚨 Alerta de colisão;
-🅿️ Estacionamento assistido;
-🛑 Frenagem automática de emergência;
-🛣️ Assistência à condução;
-🚘 Controle autônomo do veículo.
+Objetivos Específicos
+Compreender o funcionamento dos sistemas automatizados.
+Identificar os principais componentes de um veículo automatizado.
+Utilizar sensores para identificar obstáculos e condições do ambiente.
+Aplicar conceitos de programação e controle.
+Integrar componentes mecânicos e eletrônicos.
+Desenvolver soluções para melhorar a segurança e eficiência do veículo.
+🏁 Conclusão
 
-Nos níveis mais avançados de automação, o veículo pode tomar decisões utilizando informações sobre:
+A automação de veículos representa uma importante aplicação da Mecatrônica, reunindo conhecimentos de mecânica, eletrônica, programação e controle.
 
-Condições do ambiente;
-Tráfego;
-Condições climáticas;
-Obstáculos;
-Mapeamento dinâmico;
-Comportamento de outros veículos.
-🧠 Nossas Tecnologias
-🤖 Inteligência Artificial e Deep Learning
+Por meio deste projeto, é possível compreender como diferentes componentes trabalham em conjunto para permitir que um veículo execute tarefas de maneira automatizada. A utilização de sensores, motores, microcontroladores e sistemas de comunicação possibilita o desenvolvimento de soluções cada vez mais eficientes e seguras.
 
-Utilização de algoritmos de inteligência artificial para:
+Dessa forma, o projeto contribui para o aprendizado prático dos conceitos de automação, robótica e controle, demonstrando suas aplicações no ambiente industrial e tecnológico.
 
-Processamento de imagens;
-Reconhecimento de padrões;
-Identificação de objetos;
-Detecção de pedestres;
-Tomada de decisões em milissegundos.
-📡 Fusão de Sensores — Sensor Fusion
+📚 Referências
+Materiais didáticos do curso de Mecatrônica 2.
+Manuais técnicos dos componentes utilizados no projeto.
+Documentação dos microcontroladores e sensores utilizados.
+Conteúdos relacionados à automação, robótica e sistemas de controle.
 
-Combinação de diferentes sensores para criar uma percepção mais completa do ambiente ao redor do veículo:
 
-📷 Câmeras;
-🔦 LIDAR;
-📡 Radar;
-📍 Sensores ultrassônicos.
 
-A combinação dessas tecnologias permite uma percepção 360° mais confiável.
-
-🎯 Controle Preditivo
-
-Algoritmos capazes de antecipar situações e auxiliar o veículo na tomada de decisões, como:
-
-Curvas;
-Obstáculos;
-Mudanças de faixa;
-Frenagens;
-Comportamento de outros veículos.
-☁️ Atualizações Over-the-Air — OTA
-
-Atualizações remotas de software que permitem implementar melhorias e correções sem a necessidade de visitas técnicas.
-
-🔐 Cibersegurança Automotiva
-
-Sistemas voltados para a proteção dos veículos contra ameaças digitais, utilizando mecanismos como:
-
-Comunicação criptografada;
-Proteção dos módulos eletrônicos;
-Monitoramento de possíveis invasões;
-Segurança na comunicação entre sistemas.
-📊 Benefícios
-
-A tecnologia da AutoDrive busca proporcionar benefícios para motoristas, empresas e para a mobilidade urbana.
-
-Benefício	Resultado
-🚨 Redução de acidentes	Até 40% com sistemas ativos de frenagem e desvio
-⚡ Eficiência energética e de rotas	Até 35% de aumento
-🖥️ Monitoramento	24/7
-🎯 Detecção de obstáculos e pedestres	Até 98% de precisão
-
-Observação: os valores apresentados são metas/estimativas do projeto e devem ser validados por testes e fontes técnicas antes de serem tratados como resultados experimentais comprovados.
-
-🌟 Diferenciais da AutoDrive
-🔄 Compatibilidade Ampla
-
-A plataforma pode ser adaptada para diferentes tipos de veículos:
-
-⚡ Elétricos;
-🔋 Híbridos;
-⛽ Flex;
-🚗 Veículos a combustão.
-📊 Dados em Tempo Real
-
-Telemetria e informações do veículo acessíveis por meio de:
-
-🖥️ Painel digital;
-📱 Aplicativo móvel.
-👨‍🔧 Suporte Especializado
-
-Equipe especializada em tecnologia automotiva para auxiliar na implementação e manutenção da plataforma.
-
-🚀 Evolução Contínua
-
-O sistema pode receber novas funcionalidades e melhorias de software, permitindo a evolução da plataforma sem necessariamente exigir a substituição do hardware.
-
-🚀 Visão de Futuro
-
-A AutoDrive acredita que a automação veicular não é apenas uma tendência, mas uma revolução silenciosa capaz de transformar a mobilidade.
-
-Nosso objetivo é contribuir para:
-
-🛡️ Salvar vidas;
-🏙️ Otimizar cidades;
-🌱 Tornar o transporte mais sustentável;
-🚦 Reduzir problemas de mobilidade;
-🤖 Expandir o uso responsável da automação.
-
-Nossa missão é liderar essa transformação por meio de uma tecnologia confiável, ética e centrada no ser humano.
-
-📌 Junte-se a Nós
-
-Se você é:
-
-🚚 Frotista;
-🏭 Montadora;
-💻 Desenvolvedor;
-🚘 Entusiasta da mobilidade;
-
-a AutoDrive busca oferecer uma solução adequada às suas necessidades.
-
-Vamos construir juntos o futuro da condução.
-
-🚗 AutoDrive
-A estrada inteligente começa aqui.
 
 
 
