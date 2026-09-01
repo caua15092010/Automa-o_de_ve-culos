@@ -1,46 +1,141 @@
-# Automa-o_de_ve-culos
-Automação_de_veículos
-Artur, Bernardo, Cauã, Ezequiel, Juan L. e Samuel - 104 - Mecatrônica 2
 
 🚗 AutoDrive – Automação Veicular Inteligente
-A AutoDrive é uma plataforma de automação veicular que integra inteligência artificial, sensores de última geração e conectividade em tempo real para transformar a maneira como interagimos com os veículos. Nosso propósito é tornar a mobilidade mais segura, eficiente e acessível, oferecendo soluções que vão desde a assistência à condução até o controle autônomo completo.
 
-🔍 O que é automação de veículos?
-A automação veicular consiste na aplicação de tecnologias eletrônicas, computacionais e de sensoriamento para reduzir ou eliminar a intervenção humana no controle de um veículo. Isso inclui desde sistemas de alerta de colisão e estacionamento assistido até níveis mais avançados de autonomia, onde o veículo toma decisões baseadas em dados ambientais, tráfego, condições climáticas e mapeamento dinâmico.
+Automação de veículos
+Artur, Bernardo, Cauã, Ezequiel, Juan L. e Samuel — 104 - Mecatrônica 2
 
-🧠 Nossas tecnologias
-Inteligência Artificial e Deep Learning – Processamento de imagens, reconhecimento de padrões e tomada de decisão em milissegundos.
+📌 Sobre o Projeto
 
-Fusão de Sensores (Sensor Fusion) – Combinação de câmeras, LIDAR, radar e sensores ultrassônicos para uma percepção 360° confiável.
+A AutoDrive é uma plataforma de automação veicular que integra inteligência artificial, sensores de última geração e conectividade em tempo real para transformar a maneira como interagimos com os veículos.
 
-Controle Preditivo – Algoritmos que antecipam curvas, obstáculos, mudanças de faixa e comportamento de outros veículos.
+Nosso propósito é tornar a mobilidade mais segura, eficiente e acessível, oferecendo soluções que vão desde a assistência à condução até níveis avançados de autonomia, nos quais o veículo é capaz de tomar decisões com base em dados do ambiente.
 
-Atualizações Over‑the‑Air (OTA) – Melhorias contínuas de software sem necessidade de visitas técnicas.
+🔍 O que é Automação de Veículos?
 
-Cibersegurança Automotiva – Proteção contra invasões e comunicação criptografada entre módulos do veículo.
+A automação veicular consiste na aplicação de tecnologias eletrônicas, computacionais e de sensoriamento para reduzir ou eliminar a intervenção humana no controle de um veículo.
 
-📊 Benefícios comprovados
-Redução de até 40% em acidentes com sistemas ativos de frenagem e desvio.
+Essas tecnologias incluem desde sistemas de:
 
-Aumento de 35% na eficiência energética e de rotas.
+🚨 Alerta de colisão;
+🅿️ Estacionamento assistido;
+🛑 Frenagem automática de emergência;
+🛣️ Assistência à condução;
+🚘 Controle autônomo do veículo.
 
-Monitoramento 24/7 com diagnósticos remotos e alertas preditivos.
+Nos níveis mais avançados de automação, o veículo pode tomar decisões utilizando informações sobre:
 
-Taxa de precisão de 98% na detecção de obstáculos e pedestres.
+Condições do ambiente;
+Tráfego;
+Condições climáticas;
+Obstáculos;
+Mapeamento dinâmico;
+Comportamento de outros veículos.
+🧠 Nossas Tecnologias
+🤖 Inteligência Artificial e Deep Learning
 
-🌟 Diferenciais AutoDrive
-Compatibilidade ampla – Adaptável a veículos elétricos, híbridos, flex e a combustão.
+Utilização de algoritmos de inteligência artificial para:
 
-Dados em tempo real – Telemetria acessível via painel digital ou aplicativo móvel.
+Processamento de imagens;
+Reconhecimento de padrões;
+Identificação de objetos;
+Detecção de pedestres;
+Tomada de decisões em milissegundos.
+📡 Fusão de Sensores — Sensor Fusion
 
-Suporte especializado – Equipe de engenheiros automotivos disponível 24 horas.
+Combinação de diferentes sensores para criar uma percepção mais completa do ambiente ao redor do veículo:
 
-Evolução contínua – O veículo se torna mais inteligente com o tempo, sem necessidade de troca de hardware.
+📷 Câmeras;
+🔦 LIDAR;
+📡 Radar;
+📍 Sensores ultrassônicos.
 
-🚀 Visão de futuro
-A AutoDrive acredita que a automação veicular não é apenas uma tendência, mas uma revolução silenciosa que salvará vidas, otimizará cidades e tornará o transporte mais sustentável. Nossa missão é liderar essa transformação com tecnologia confiável, ética e centrada no ser humano.
+A combinação dessas tecnologias permite uma percepção 360° mais confiável.
 
-📌 Junte-se a nós
-Se você é frotista, montadora, desenvolvedor ou entusiasta da mobilidade, a AutoDrive tem uma solução sob medida para você. Vamos construir juntos o futuro da condução.
+🎯 Controle Preditivo
 
-AutoDrive – A estrada inteligente começa aqui.
+Algoritmos capazes de antecipar situações e auxiliar o veículo na tomada de decisões, como:
+
+Curvas;
+Obstáculos;
+Mudanças de faixa;
+Frenagens;
+Comportamento de outros veículos.
+☁️ Atualizações Over-the-Air — OTA
+
+Atualizações remotas de software que permitem implementar melhorias e correções sem a necessidade de visitas técnicas.
+
+🔐 Cibersegurança Automotiva
+
+Sistemas voltados para a proteção dos veículos contra ameaças digitais, utilizando mecanismos como:
+
+Comunicação criptografada;
+Proteção dos módulos eletrônicos;
+Monitoramento de possíveis invasões;
+Segurança na comunicação entre sistemas.
+📊 Benefícios
+
+A tecnologia da AutoDrive busca proporcionar benefícios para motoristas, empresas e para a mobilidade urbana.
+
+Benefício	Resultado
+🚨 Redução de acidentes	Até 40% com sistemas ativos de frenagem e desvio
+⚡ Eficiência energética e de rotas	Até 35% de aumento
+🖥️ Monitoramento	24/7
+🎯 Detecção de obstáculos e pedestres	Até 98% de precisão
+
+Observação: os valores apresentados são metas/estimativas do projeto e devem ser validados por testes e fontes técnicas antes de serem tratados como resultados experimentais comprovados.
+
+🌟 Diferenciais da AutoDrive
+🔄 Compatibilidade Ampla
+
+A plataforma pode ser adaptada para diferentes tipos de veículos:
+
+⚡ Elétricos;
+🔋 Híbridos;
+⛽ Flex;
+🚗 Veículos a combustão.
+📊 Dados em Tempo Real
+
+Telemetria e informações do veículo acessíveis por meio de:
+
+🖥️ Painel digital;
+📱 Aplicativo móvel.
+👨‍🔧 Suporte Especializado
+
+Equipe especializada em tecnologia automotiva para auxiliar na implementação e manutenção da plataforma.
+
+🚀 Evolução Contínua
+
+O sistema pode receber novas funcionalidades e melhorias de software, permitindo a evolução da plataforma sem necessariamente exigir a substituição do hardware.
+
+🚀 Visão de Futuro
+
+A AutoDrive acredita que a automação veicular não é apenas uma tendência, mas uma revolução silenciosa capaz de transformar a mobilidade.
+
+Nosso objetivo é contribuir para:
+
+🛡️ Salvar vidas;
+🏙️ Otimizar cidades;
+🌱 Tornar o transporte mais sustentável;
+🚦 Reduzir problemas de mobilidade;
+🤖 Expandir o uso responsável da automação.
+
+Nossa missão é liderar essa transformação por meio de uma tecnologia confiável, ética e centrada no ser humano.
+
+📌 Junte-se a Nós
+
+Se você é:
+
+🚚 Frotista;
+🏭 Montadora;
+💻 Desenvolvedor;
+🚘 Entusiasta da mobilidade;
+
+a AutoDrive busca oferecer uma solução adequada às suas necessidades.
+
+Vamos construir juntos o futuro da condução.
+
+🚗 AutoDrive
+A estrada inteligente começa aqui.
+
+Se quiser, também posso transformar isso em um README de GitHub ainda mais visual, com banner, badges, índice, seção de integrantes, tecnologias usadas e espaço para fotos/vídeo do projeto.
+
