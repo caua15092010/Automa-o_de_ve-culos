@@ -1,6 +1,6 @@
 # Automa-o_de_ve-culos
 Automação_de_veículos
-Bernardo, Cauã, Ezequiel, Juan L. e Samuel - 104 - Mecatrônica 2
+Artur, Bernardo, Cauã, Ezequiel, Juan L. e Samuel - 104 - Mecatrônica 2
 
 🚗 AutoDrive – Automação Veicular Inteligente
 A AutoDrive é uma plataforma de automação veicular que integra inteligência artificial, sensores de última geração e conectividade em tempo real para transformar a maneira como interagimos com os veículos. Nosso propósito é tornar a mobilidade mais segura, eficiente e acessível, oferecendo soluções que vão desde a assistência à condução até o controle autônomo completo.
