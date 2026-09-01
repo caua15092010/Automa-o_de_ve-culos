@@ -137,5 +137,5 @@ Vamos construir juntos o futuro da condução.
 🚗 AutoDrive
 A estrada inteligente começa aqui.
 
-Se quiser, também posso transformar isso em um README de GitHub ainda mais visual, com banner, badges, índice, seção de integrantes, tecnologias usadas e espaço para fotos/vídeo do projeto.
+
 
