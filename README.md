@@ -5,7 +5,6 @@ Curso	Mecatrônica 2
 Tema	Automação de veículos
 Local / Laboratório	Sala: 104
 👥 Integrantes da Equipe:
-Artur
 Bernardo
 Cauã
 Ezequiel
