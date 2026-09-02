@@ -91,7 +91,6 @@ Manuais técnicos dos componentes utilizados no projeto.
 Documentação dos microcontroladores e sensores utilizados.
 Conteúdos relacionados à automação, robótica e sistemas de controle.
 
-https://github.com/caua15092010/Automa-o_de_ve-culos.git
 
 
 
